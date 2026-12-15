@@ -3,28 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cliffmarch - gameplay film</title>
-<meta property="og:title" content="Cliffmarch - gameplay film">
+<title>Cliffmarch - a strategy game for fans of the 2000s RTS classics</title>
+<meta name="description" content="Cliffmarch is a settlement strategy game in development, built in Godot, for everyone who misses the RTS games of the early 2000s.">
+<meta property="og:title" content="Cliffmarch">
 <meta property="og:description" content="A settlement strategy game for everyone who misses the RTS games of the early 2000s.">
 <meta property="og:image" content="https://kerim-turk.github.io/cliffmarch/poster.jpg">
 <style>
-  html, body { margin: 0; background: #0b0907; color: #efe3c6; font-family: Georgia, serif; }
-  main { max-width: 1280px; margin: 0 auto; padding: 32px 20px 48px; text-align: center; }
-  h1 { color: #e9c77b; font-weight: normal; letter-spacing: 4px; font-size: 44px; margin: 0 0 6px; }
-  p { margin: 0 0 24px; font-style: italic; opacity: .85; }
-  video { width: 100%; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,.7); background: #000; }
+  html, body { margin: 0; background: #0b0907; color: #efe3c6; font-family: Georgia, "Times New Roman", serif; line-height: 1.55; }
+  main { max-width: 960px; margin: 0 auto; padding: 40px 22px 56px; }
+  h1 { color: #e9c77b; font-weight: normal; letter-spacing: 5px; font-size: 52px; margin: 0; text-align: center; }
+  .tag { text-align: center; font-style: italic; opacity: .85; margin: 4px 0 28px; font-size: 19px; }
+  .film { position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 12px 44px rgba(0,0,0,.75); background: #000; }
+  video { display: block; width: 100%; }
+  .note { text-align: center; font-size: 15px; opacity: .7; margin: 10px 0 34px; }
+  h2 { color: #e9c77b; font-weight: normal; font-size: 26px; border-bottom: 1px solid rgba(233,199,123,.3); padding-bottom: 6px; margin: 34px 0 14px; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 8px 0; }
+  b { color: #f3e6c8; }
+  footer { margin-top: 40px; text-align: center; font-size: 15px; opacity: .75; }
   a { color: #e9c77b; }
-  footer { margin-top: 20px; font-size: 15px; opacity: .8; }
 </style>
 </head>
 <body>
 <main>
   <h1>Cliffmarch</h1>
-  <p>A settlement strategy game for everyone who misses the RTS games of the early 2000s.</p>
-  <video controls autoplay playsinline preload="metadata" poster="poster.jpg">
-    <source src="cliffmarch-film.mp4" type="video/mp4">
-  </video>
-  <footer><a href="https://github.com/Kerim-TURK/cliffmarch">About the game on GitHub</a> · Built and directed by Kerim TURK</footer>
+  <p class="tag">A settlement strategy game for everyone who misses the RTS games of the early 2000s.</p>
+
+  <p>Begin with a keep and a handful of villagers on a quiet coast. Every log and every stone is carried by hand, the
+  town grows one house at a time, and over four ages the village becomes a walled kingdom with its own army,
+  its own fleet and rival lords on the horizon.</p>
+
+  <h2>Gameplay film</h2>
+  <div class="film">
+    <video controls playsinline preload="none" poster="poster.jpg">
+      <source src="cliffmarch-film.mp4" type="video/mp4">
+    </video>
+  </div>
+  <p class="note">About 1:40, narrated. Press play when you are ready (80 MB).</p>
+
+  <h2>What you do</h2>
+  <ul>
+    <li><b>Build a village into a kingdom.</b> Grow from a hamlet to a town, a stronghold and a kingdom; every age changes how your town looks.</li>
+    <li><b>Run production chains.</b> Fields, mills and bakeries turn grain into bread; no two towns grow alike.</li>
+    <li><b>Every load is carried.</b> Villagers haul each log, sack and stone by hand, so roads and storehouses matter.</li>
+    <li><b>Trade by sea.</b> Load a ship, send it to the outer port and bring back gold.</li>
+    <li><b>Raise walls, hold the gate.</b> Palisades give way to stone walls, gatehouses and towers.</li>
+    <li><b>Lead an army.</b> Spearmen, archers, swordsmen, cavalry and knights, each with its counter, against raiders and rival lords.</li>
+  </ul>
+
+  <h2>Status</h2>
+  <p>In development as a side project, built in Godot. It is not available to download yet.</p>
+
+  <footer>Built and directed by Kerim TURK · <a href="https://github.com/Kerim-TURK">GitHub</a></footer>
 </main>
 </body>
 </html>
